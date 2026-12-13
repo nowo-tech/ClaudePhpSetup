@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## Table of contents
 
 - [[Unreleased]](#unreleased)
+- [[1.2.2] - 2026-12-13](#122---2026-12-13)
 - [[1.2.1] - 2026-10-21](#121---2026-10-21)
 - [[1.2.0] - 2026-10-13](#120---2026-10-13)
 - [[1.1.13] - 2026-10-09](#1113---2026-10-09)
@@ -28,6 +29,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.2.2] - 2026-12-13
+
 ### Changed
 
 - PHP 8.6 support in CI (stable, no allowed failures): `composer.json` allows PHP below 8.7 (was below 8.6) and a forward-compatibility workflow runs the suite on PHP 8.6.
@@ -35,6 +38,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Documentation
 
 - README: GitHub stars badge added to the badge row, before Coverage (REQ-DOCS-004).
+
+[1.2.2]: https://github.com/nowo-tech/ClaudePhpSetup/releases/tag/v1.2.2
 
 ## [1.2.1] - 2026-10-21
 
