@@ -101,7 +101,7 @@ final readonly class QuestionTree
                     $config->frameworkVersion = $this->console->choice(
                         question: 'Upgrading to which Symfony version?',
                         choices: $upgradeToChoices,
-                        default: $upgradeToChoices[array_key_first($upgradeToChoices)] ?? $currentVersion,
+                        default: $upgradeToChoices[0],
                     );
                     $config->upgradeFromVersion = $currentVersion;
                 }

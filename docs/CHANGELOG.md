@@ -29,6 +29,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Dependency updates (2026-12): composer/composer 2.11.4+ (PKSA-t92s-1vck-jm9n).
+
 ## [1.2.2] - 2026-12-13
 
 ### Changed
