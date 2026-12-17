@@ -7,6 +7,7 @@
 - [Slash commands](#slash-commands)
   - [Adding a custom command](#adding-a-custom-command)
 - [Sub-agents](#sub-agents)
+- [Your responsibilities](#your-responsibilities)
 - [Keeping files in sync](#keeping-files-in-sync)
 
 ## Generated files are yours
