@@ -84,4 +84,20 @@ Composer **plugin** that scaffolds **Claude Code** project assets (`CLAUDE.md`, 
 
 ## Validation
 
-PHPUnit, PHPStan, inventory audit.
+```bash
+make qa                     # code style, PHPStan and PHPUnit
+make test-coverage          # PHPUnit with coverage
+make igor                   # worker-state audit
+make release-check          # full pre-release chain
+git ls-files src | wc -l    # must equal SC-001 (20)
+```
+
+---
+
+## Related documentation
+
+- [`docs/SPEC-DRIVEN-DEVELOPMENT.md`](../../docs/SPEC-DRIVEN-DEVELOPMENT.md): how behaviour is specified and validated
+- [`docs/SPEC-KIT.md`](../../docs/SPEC-KIT.md): Spec Kit manual
+- [`docs/INSTALLATION.md`](../../docs/INSTALLATION.md): installation
+- [`docs/CONFIGURATION.md`](../../docs/CONFIGURATION.md): generated files and configuration
+- [`docs/USAGE.md`](../../docs/USAGE.md): usage
